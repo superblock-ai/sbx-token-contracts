@@ -61,4 +61,4 @@ forge test
 
 ## License
 
-MIT
+[MIT](LICENSE). Copyright (c) 2026 SBX Group Ltd. The MIT licence covers the code only: it grants no right to the SUPERBLOCK or SBX names and logos.
